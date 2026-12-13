@@ -5,6 +5,7 @@ A responsive, glassmorphism-styled web calculator built with vanilla HTML, CSS, 
 Features
 
 • Modern UI/UX: Sleek dark-mode glassmorphism design that adapts smoothly to mobile, tablet, and desktop screens.
+
 • Keyboard Support: Type numbers, operators (+, -, *, /), Enter or = to calculate, Backspace to delete, and Escape to clear.
 • Smart Number Formatting: Automatically adds comma separators for large numbers and prevents multiple decimal points in a single operand.
 • Error Handling: Protects against division-by-zero errors and resolves standard JavaScript floating-point precision issues (such as 0.1 + 0.2).
@@ -16,6 +17,7 @@ Show Code
 Technologies Used
 
 • HTML5: Semantic structure and data attributes for clean DOM selection.
+
 • CSS3: CSS Grid layout, Flexbox alignment, and backdrop-filter blur effects.
 • JavaScript (ES6+): Object-oriented Calculator class architecture for state management and event handling.
 
